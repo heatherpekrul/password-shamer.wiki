@@ -9,3 +9,5 @@
 * [Fabric.com](https://www.fabric.com/) - Alphanumeric characters only
 * [Eddie Bauer](https://www.eddiebauer.com/) - max 20 characters
 * [MyMazda](https://www.mymazda.com/) - max 16 characters, alphanumeric characters only, restricts special characters
+* [REI](https://www.rei.com/) - max 16 characters
+* [Blizzard Gear Store](https://www.blizzardgearstore.com/) - max 20 characters
