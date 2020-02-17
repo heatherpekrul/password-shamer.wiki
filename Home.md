@@ -12,3 +12,5 @@
 * [REI](https://www.rei.com/) - max 16 characters
 * [Blizzard Gear Store](https://www.blizzardgearstore.com/) - max 20 characters
 * [Soccer.com](https://www.soccer.com/) - cannot contain more than 4 of the same character in the entire password
+* [Sephora](https://www.sephora.com/) - max 12 characters, no spaces
+* [Kate Spade](https://www.katespade.com/) - max 20 characters
