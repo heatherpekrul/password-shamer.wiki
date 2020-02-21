@@ -3,6 +3,7 @@
 ## Todos
 * Integrate postcss to ensure autoprefixing and some cross-browser compatibility
 * Rework data format to create problem categories rather than relying solely on text descriptions
+* setup Travis CI
 
 ## Entities to add
 * Update T Rowe Price - here are the password requirements for it now:
@@ -15,3 +16,10 @@ not contain or be the same as your username
 
 * Williams Sonoma
 Between 8 to 25 characters in length
+
+* Bath & Body Works
+At least 8 & no more than 50 characters
+Contains at least one number (0-9)
+Contains at least one upper-case letter (A-Z)
+Contains at least one lower-case letter (a-z)
+No space(s)
