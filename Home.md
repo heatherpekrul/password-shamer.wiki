@@ -39,3 +39,44 @@ More than 3 special characters
 Use between 8 and 20 characters
 Include at least one letter
 Does not contain blank spaces or the following special characters: < > " \ . ,
+
+* Sun Life
+between 8 and 10 characters, no spaces, symbols, or accents
+
+* Air France
+
+* Bitwig
+
+* Citibank
+password not case sensitive
+
+* update battle.net / blizzard - not case sensitive
+
+* Facebook not case sensitive
+
+* Aerlingus
+
+* Capital One
+
+* Netgear
+
+* Pizza Hut
+
+* Sarpinos - rules unknown - simply errors out when certain characters, like the pound sign, are used saying that "The password fields must match." - gosarpinos.com
+
+* Virgin Media
+
+* https://www.dfrobot.com/
+
+* Equifax
+
+* Ubisoft
+
+* MySubaru
+
+* Aegean Airlines
+
+* Royal Dutch Airlines
+
+* FedEx
+
