@@ -37,5 +37,5 @@ More than 3 special characters
 
 * Costco
 Use between 8 and 20 characters
-failInclude at least one letter
+Include at least one letter
 Does not contain blank spaces or the following special characters: < > " \ . ,
