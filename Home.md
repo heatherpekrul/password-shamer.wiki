@@ -23,3 +23,14 @@ Contains at least one number (0-9)
 Contains at least one upper-case letter (A-Z)
 Contains at least one lower-case letter (a-z)
 No space(s)
+
+* Delta Air Lines
+Must contain
+8-20 characters
+1 number
+1 uppercase and 1 lowercase letter
+
+Cannot contain
+The "@" or "<" symbols
+Your SkyMiles number, email or username
+More than 3 special characters
