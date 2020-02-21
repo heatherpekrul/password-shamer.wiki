@@ -12,3 +12,6 @@ contain at least 2 numbers
 not contain these characters: ` . , + " % & ' \ ; = ^ { }
 not contain more than 3 of the same character repeated sequentially
 not contain or be the same as your username
+
+* Williams Sonoma
+Between 8 to 25 characters in length
