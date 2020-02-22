@@ -36,8 +36,6 @@ password not case sensitive
 
 * Ubisoft
 
-* MySubaru
-
 * Aegean Airlines
 
 * Royal Dutch Airlines
