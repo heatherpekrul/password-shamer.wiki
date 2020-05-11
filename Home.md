@@ -42,3 +42,5 @@ password not case sensitive
 * FedEx
 
 * office max
+
+* Prairie Nursery (https://www.prairienursery.com/) - 6-15 Alphanumeric
