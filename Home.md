@@ -42,7 +42,3 @@ password not case sensitive
 * FedEx
 
 * office max
-
-* Prairie Nursery (https://www.prairienursery.com/) - 6-15 Alphanumeric
-
-* roomsketcher.com - Must be 6 to 20 characters, letters and digits only.
